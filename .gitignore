@@ -159,6 +159,16 @@ ENV/
 env.bak/
 venv.bak/
 
+# Local credentials, Telegram account data, and job/resume files
+.env.*
+!.env.example
+*.session*
+*.pdf
+*.doc
+*.docx
+sent_jobs.json
+.DS_Store
+
 # Conda environments
 conda-meta/
 
